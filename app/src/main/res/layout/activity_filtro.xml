@@ -134,7 +134,7 @@
         android:id="@+id/btProximo"
         android:layout_width="350dp"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="164dp"
+        android:layout_marginBottom="140dp"
         android:backgroundTint="#03224c"
         android:fontFamily="@font/playfair_display"
         android:letterSpacing="0.15"

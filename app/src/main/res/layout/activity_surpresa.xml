@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -7,60 +6,63 @@
     android:layout_height="match_parent"
     tools:context=".SurpresaActivity"
     android:background="@drawable/background_gradient">
-    >
+
+    <Button
+        android:id="@+id/btSurpresa"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:text="@string/interigacao"
+        android:textColor="#FFFFFF"
+        android:background="@android:color/transparent"
+        android:fontFamily="@font/playfair_display"
+        android:autoSizeTextType="uniform"
+        android:autoSizeMinTextSize="100sp"
+        android:autoSizeMaxTextSize="600sp"
+        android:autoSizeStepGranularity="10sp"
+        android:shadowColor="#FFFFFFFF"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="40"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/textView4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:gravity="center"
+        android:layout_margin="16dp"
+        />
 
     <TextView
         android:id="@+id/textView4"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="76dp"
         android:fontFamily="@font/playfair_display"
         android:letterSpacing="0.3"
-        android:shadowColor="#ffff"
+        android:shadowColor="#FFFFFFFF"
         android:shadowDx="0"
         android:shadowDy="0"
-        android:shadowRadius="5"
-        android:textAlignment="center"
+        android:shadowRadius="10"
+        android:text="SURPREENDA-SE"
+        android:textAllCaps="true"
         android:textColor="#FFFFFF"
-        android:textSize="24sp"
+        android:textSize="20sp"
         android:textStyle="bold"
-        tools:layout_editor_absoluteX="95dp"
-        tools:layout_editor_absoluteY="51dp"
-        android:layout_marginTop="104dp"
-        android:text="Surpreenda-se"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-         />
-
-    <Button
-        android:id="@+id/btSurpresa"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/interigacao"
-        android:textColor="#FFFFFF"
-        android:shadowColor="#AAFFFFFF"
-        android:shadowDx="0"
-        android:shadowDy="0"
-        android:shadowRadius="20"
-        app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        android:textSize="400sp"
-        android:layout_centerInParent="true"
-        android:fontFamily="@font/playfair_display"
-        android:background="@android:color/transparent"/>
-    />
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_goneMarginBottom="500dp" />
 
     <ImageButton
         android:id="@+id/btVoltar2"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        app:layout_constraintStart_toStartOf="parent"
+        android:background="@android:color/transparent"
+        app:srcCompat="@android:drawable/ic_menu_revert"
         app:layout_constraintTop_toTopOf="parent"
-        app:srcCompat="@android:drawable/ic_menu_revert" />
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_margin="8dp"/>
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
+

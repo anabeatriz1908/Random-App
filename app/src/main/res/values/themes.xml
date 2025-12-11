@@ -1,8 +1,9 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
     <style name="Base.Theme.RandonProjet" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- Customize your light theme here -->
+        <item name="android:statusBarColor">#91c6f9</item> <!-- Azul escuro -->
+        <item name="android:navigationBarColor">#91c6f9</item> <!-- Opcional: barra de navegação -->
+        <item name="android:windowLightStatusBar">true</item> <!-- Texto da barra escuro para tema claro -->
     </style>
 
     <style name="Theme.RandonProjet" parent="Base.Theme.RandonProjet" />
